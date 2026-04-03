@@ -1,0 +1,10 @@
+2026-03-18 16:24:08,479 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-18 16:28:18,951 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-18 16:35:43,026 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-18 17:30:58,934 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-18 18:04:45,054 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-18 18:04:45,054 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-18 18:04:45,069 - INFO -  * Restarting with stat
+2026-03-18 18:04:46,446 - WARNING -  * Debugger is active!
+2026-03-18 18:04:46,451 - INFO -  * Debugger PIN: 846-025-760

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Binance Futures Trading Bot</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        label { display: block; margin-top: 10px; }
+        input, select { width: 300px; padding: 5px; margin-top: 5px; }
+        button { margin-top: 15px; padding: 10px 20px; }
+        .result { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+        .error { color: red; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h2>Trading Bot Interface</h2>
+    <form method="POST">
+        <label>API Key:</label>
+        <input type="text" name="api_key">
+
+        <label>API Secret:</label>
+        <input type="password" name="api_secret">
+
+        <label>Symbol:</label>
+        <input type="text" name="symbol" value="BTCUSDT">
+
+        <label>Side:</label>
+        <select name="side">
+            <option value="BUY">BUY</option>
+            <option value="SELL">SELL</option>
+        </select>
+
+        <label>Order Type:</label>
+        <select name="type">
+            <option value="MARKET">MARKET</option>
+            <option value="LIMIT">LIMIT</option>
+            <option value="STOP_LIMIT">STOP_LIMIT</option>
+        </select>
+
+        <label>Quantity:</label>
+        <input type="text" name="quantity">
+
+        <label>Price (for LIMIT):</label>
+        <input type="text" name="price">
+
+        <label>Stop Price (for STOP_LIMIT):</label>
+        <input type="text" name="stop_price">
+
+        <button type="submit">Place Order</button>
+    </form>
+
+    {% if result %}
+        <div class="result">
+            <h3>Order Summary:</h3>
+            <pre>{{ result }}</pre>
+        </div>
+    {% endif %}
+
+    {% if error %}
+        <div class="error">
+            <h3>Error: {{ error }}</h3>
+        </div>
+    {% endif %}
+</body>
+</html>
